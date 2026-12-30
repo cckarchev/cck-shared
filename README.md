@@ -135,7 +135,7 @@ game's faction colors) stay in that project, defined on top of these.
 
 ## Commands
 
-Requires Node 24.21 or later (`.node-version`).
+Requires Node 26.15 or later (`.node-version`).
 
 | Command              | What it does                                                        |
 | :------------------- | :------------------------------------------------------------------ |

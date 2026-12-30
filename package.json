@@ -23,7 +23,7 @@
     "NOTICE"
   ],
   "engines": {
-    "node": ">=24.21.0"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "verify": "npm run check && npm run typecheck && npm test",
@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.12",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
