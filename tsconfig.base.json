@@ -3,7 +3,7 @@
   // only what is its own: lib, types, jsx, paths and include. Paths stay in the
   // project because they resolve against the file that declares them.
   "compilerOptions": {
-    "target": "es2023",
+    "target": "es2024",
     "module": "esnext",
     "moduleResolution": "bundler",
     "moduleDetection": "force",
